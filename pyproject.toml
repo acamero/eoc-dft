@@ -1,0 +1,20 @@
+[project]
+name = "eoc-dft"
+version = "0.1.0"
+description = "Grundlagen und Anwendungen der diskreten Fourier-Transformation (DFT)"
+requires-python = ">=3.10,<3.13"
+dependencies = [
+"numpy>=1.26.0",
+"matplotlib>=3.8.0",
+"scipy>=1.11.0",
+"librosa>=0.10.2",
+"sounddevice>=0.4.6",
+"torch>=2.2.0",
+"ipykernel>=6.29.0",
+"jupyterlab>=4.1.0",
+]
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+[tool.uv]
+managed = true
