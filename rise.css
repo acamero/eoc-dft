@@ -1,0 +1,34 @@
+"rise": {
+  "theme": "simple",
+  "transition": "none",
+  "scroll": true,
+  "width": "90%",
+  "height": "90%"
+}
+
+/* Tamaño base de toda la presentación RISE */
+.reveal {
+    font-size: 20px !important;
+}
+
+/* Párrafos, listas y celdas de tablas */
+.reveal p, .reveal li, .reveal td, .reveal th {
+    font-size: 24px !important;
+    line-height: 1.4 !important;
+}
+
+/* Títulos */
+.reveal h1 { font-size: 48px !important; }
+.reveal h2 { font-size: 32px !important; }
+.reveal h3 { font-size: 24px !important; }
+
+/* Bloques de código */
+.reveal .CodeMirror, .reveal pre, .reveal code {
+    font-size: 20px !important;
+}
+
+/* Fórmulas matemáticas */
+.reveal .MathJax, .reveal mjx-container {
+    font-size: 100% !important;
+}
+
